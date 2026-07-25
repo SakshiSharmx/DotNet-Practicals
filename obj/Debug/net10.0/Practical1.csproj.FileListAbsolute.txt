@@ -1,0 +1,14 @@
+C:\Users\6400\Downloads\Practical1\bin\Debug\net10.0\Practical1.exe
+C:\Users\6400\Downloads\Practical1\bin\Debug\net10.0\Practical1.deps.json
+C:\Users\6400\Downloads\Practical1\bin\Debug\net10.0\Practical1.runtimeconfig.json
+C:\Users\6400\Downloads\Practical1\bin\Debug\net10.0\Practical1.dll
+C:\Users\6400\Downloads\Practical1\bin\Debug\net10.0\Practical1.pdb
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.AssemblyInfoInputs.cache
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.AssemblyInfo.cs
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.csproj.CoreCompileInputs.cache
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.dll
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\refint\Practical1.dll
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.pdb
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\Practical1.genruntimeconfig.cache
+C:\Users\6400\Downloads\Practical1\obj\Debug\net10.0\ref\Practical1.dll
